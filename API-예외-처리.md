@@ -23,7 +23,7 @@ Tag 서비스에서 10개 이상으로 안나올 것 같아서 토의 필요합�
 예외 이름은 각자 자유입니다.
 반드시 내부에서 try catch를 통해 예외를 잡도록 구현합니다.
 
-### :earth_asia: Http 응답으로 전달될 예외
+### (1) Http 응답으로 전달될 예외
 
 ##### 백엔드 코드
 ```java
@@ -37,7 +37,7 @@ public class Api{기능명}Exception extends ApiException {...}
 }
 ```
 
-### :desktop_computer: 사용자에게 전달하지 않는 내부 예외 (`서버 에러`)
+### (2) 사용자에게 전달하지 않는 내부 예외 (`서버 에러`)
 ```java
 public class {명명은 자유} extends Exception {...}
 ```

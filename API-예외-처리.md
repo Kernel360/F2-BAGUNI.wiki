@@ -32,7 +32,9 @@ public class ApiUserException extends ApiException {
 
 #### `ApiExeption` = unchecked exception
 각 기능마다 ApiException을 상속받아 구현합니다.
+
 이름은 Api{도메인명}Exception 규칙을 따릅니다.
+
 예를 들어 User 기능 구현을 할 경우, `ApiUserException`을 구현합니다.
 
 #### `CustomException` = checked exception

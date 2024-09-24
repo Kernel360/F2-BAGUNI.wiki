@@ -13,6 +13,22 @@ Tag 서비스에서 10개 이상으로 안나올 것 같아서 토의 필요합�
 
 
 ## 백엔드 예외 처리 방법
+![image](https://github.com/user-attachments/assets/642aacae-3402-45cf-adfe-5f5d78aede9b)
+1. `ApiErrorCode.java` 에 관련 코드를 추가해주세요.
+2. 새로운 ApiException 추가 방법
+```java
+public class ApiUserException extends ApiException {
+
+    private ApiUserException(ApiErrorCode errorCode) { super(errorCode); }
+
+    /**
+    * TODO: Static Factory Method
+    * */
+    public static ApiUserException USER_NOT_FOUND() {
+	return new ApiUserException(ApiErrorCode.USER_NOT_FOUND);
+    }
+}
+```
 
 #### `ApiExeption` = unchecked exception
 각 기능마다 ApiException을 상속받아 구현합니다.

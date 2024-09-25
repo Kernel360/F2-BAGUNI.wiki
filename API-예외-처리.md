@@ -6,7 +6,8 @@
 
 
 ## 백엔드 예외 처리 방법
-![image](https://github.com/user-attachments/assets/642aacae-3402-45cf-adfe-5f5d78aede9b)
+
+
 1. `ApiErrorCode.java` 에 관련 코드를 추가해주세요.
 2. 새로운 ApiException 추가 방법
 ```java

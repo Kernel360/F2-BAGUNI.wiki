@@ -27,3 +27,21 @@
     - `List<User> getAllUser()`
 - 수정 메소드는 update 접두사로 시작
 - 삭제 메소드는 delete 접두사로 시작
+
+# 패키지 구조
+```
+core/
+├── auth/
+├── config/
+├── exception/
+├── model/
+|
+feature/
+└── featureExample/
+    ├── controller/
+    ├── exception/
+    ├── model/
+    ├── repository/
+    ├── service/
+    └── util/
+```

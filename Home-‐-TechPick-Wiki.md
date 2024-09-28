@@ -1,4 +1,4 @@
-## Wiki 목차
+## 목차
 
 #### :star: 공통
 - [[공통] 협업 규칙](https://github.com/Kernel360/F2-TECHPICK/wiki/%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D-%EC%A0%95%EC%9D%98)

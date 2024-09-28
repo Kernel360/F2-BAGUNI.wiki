@@ -1,5 +1,3 @@
-LinkPick 위키입니다!
-
 ## Wiki 목차
 
 #### :star: 공통

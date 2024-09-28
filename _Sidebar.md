@@ -1,4 +1,4 @@
-Wiki 목차
+## Wiki 목차
 - 공통
   - [API 예외 코드](https://github.com/Kernel360/F2-TECHPICK/wiki/API-%EC%98%88%EC%99%B8-%EC%BD%94%EB%93%9C)
 - 프론트엔드

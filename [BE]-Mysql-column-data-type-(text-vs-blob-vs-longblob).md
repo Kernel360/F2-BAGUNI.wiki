@@ -10,7 +10,7 @@ descriptionLength : 91831
 
 
 
-## text type
+### text type
 - Java code
 ```java
 public class RssRawData extends TimeTracking {
@@ -31,7 +31,7 @@ Caused by: com.mysql.cj.jdbc.exceptions.MysqlDataTruncation: Data truncation: Da
 text 타입의 경우 최대 65535 byte. utf8 기준(3바이트 문자)으로 21844 글자 저장가능.
 데이터의 길이가 너무 길기 때문에 db에 저장이 불가능함.
 
-## blob type
+### blob type
 - Java code
 ```java
 public class RssRawData extends TimeTracking {
@@ -52,7 +52,7 @@ Caused by: com.mysql.cj.jdbc.exceptions.MysqlDataTruncation: Data truncation: Da
 text type과 마찬가지로 blob type도 65536 byte이기 때문에 해당 데이터를 저장할 수 없음.   
 큰 데이터를 담을 수 있는 longblob 사용
 
-## longblob type
+### longblob type
 - Java code
 ```java
 public class RssRawData extends TimeTracking {

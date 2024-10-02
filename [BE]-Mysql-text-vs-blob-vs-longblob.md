@@ -9,7 +9,7 @@ descriptionLength : 91831
 ![image](https://github.com/user-attachments/assets/9120d995-3756-49dd-8726-77f1f17c0390)
 
 
-
+- - -
 ### text type
 - Java code
 ```java
@@ -30,7 +30,7 @@ Caused by: com.mysql.cj.jdbc.exceptions.MysqlDataTruncation: Data truncation: Da
 ```
 text 타입의 경우 최대 65535 byte. utf8 기준(3바이트 문자)으로 21844 글자 저장가능.
 데이터의 길이가 너무 길기 때문에 db에 저장이 불가능함.
-
+- - -
 ### blob type
 - Java code
 ```java
@@ -51,7 +51,7 @@ Caused by: com.mysql.cj.jdbc.exceptions.MysqlDataTruncation: Data truncation: Da
 ```
 text type과 마찬가지로 blob type도 65536 byte이기 때문에 해당 데이터를 저장할 수 없음.   
 큰 데이터를 담을 수 있는 longblob 사용
-
+- - -
 ### longblob type
 - Java code
 ```java
@@ -64,7 +64,7 @@ public class RssRawData extends TimeTracking {
 ```
 ![image](https://github.com/user-attachments/assets/972b658b-60e1-4eab-bb88-266ae50dcf5f)   
 `longblob` 사용하여 `description` 데이터 저장 성공
-
+- - -
 ## Reference
 [MySQL docs - String type size](https://dev.mysql.com/doc/refman/8.4/en/storage-requirements.html)   
 [MySQL docs - blob, text](https://dev.mysql.com/doc/refman/8.4/en/blob.html)

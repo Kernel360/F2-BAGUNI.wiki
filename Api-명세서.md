@@ -134,7 +134,7 @@
 
 |요청예시|응답예시|
 |-|-|
-|{<br>&emsp;"parentFolderId": `이동하려는폴더 id`,<br>&emsp;"structure": {<br>&emsp;&emsp;"root": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;&emsp;"type": "folder",<br>&emsp;&emsp;&emsp;&emsp;"folderId": 7,<br>&emsp;&emsp;&emsp;&emsp;"name": "폴더 이름",<br>&emsp;&emsp;&emsp;&emsp;"children": []<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"recycleBin": []<br>&emsp;}<br>}| |
+|{<br>&emsp;"parentFolderId": `이동 목적지 폴더 id`,<br>&emsp;"structure": {<br>&emsp;&emsp;"root": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;&emsp;"type": "folder",<br>&emsp;&emsp;&emsp;&emsp;"folderId": 7,<br>&emsp;&emsp;&emsp;&emsp;"name": "폴더 이름",<br>&emsp;&emsp;&emsp;&emsp;"children": []<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"recycleBin": []<br>&emsp;}<br>}| |
 
 세부사항
 - `structure`의 경우 _폴더를 이동한 후의 폴더구조_ 를 json트리 형태로 보내줘야함
@@ -148,7 +148,7 @@
 
 |요청예시|응답예시|
 |-|-|
-|{<br>&emsp;"parentFolderId": `이동하려는픽 id`,<br>&emsp;"structure": {<br>&emsp;&emsp;"root": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;&emsp;"type": "pick",<br>&emsp;&emsp;&emsp;&emsp;"pickId": 7,<br>&emsp;&emsp;&emsp;&emsp;"name": "픽 이름"<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"recycleBin": []<br>&emsp;}<br>}| |
+|{<br>&emsp;"parentFolderId": `이동 목적지 폴더 id`,<br>&emsp;"structure": {<br>&emsp;&emsp;"root": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;&emsp;"type": "pick",<br>&emsp;&emsp;&emsp;&emsp;"pickId": 7,<br>&emsp;&emsp;&emsp;&emsp;"name": "픽 이름"<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"recycleBin": []<br>&emsp;}<br>}| |
 
 세부사항
 - `structure`의 경우 _픽을 이동한 후의 폴더구조_ 를 json트리 형태로 보내줘야함
@@ -162,7 +162,7 @@
 
 |요청예시|응답예시|
 |-|-|
-|{<br>&emsp;"parentFolderId": `이동하려는폴더 id`,<br>&emsp;"structure": {<br>&emsp;&emsp;"root": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;&emsp;"type": "folder",<br>&emsp;&emsp;&emsp;&emsp;"folderId": 7,<br>&emsp;&emsp;&emsp;&emsp;"name": "폴더 이름",<br>&emsp;&emsp;&emsp;&emsp;"children": []<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"recycleBin": []<br>&emsp;}<br>}| |
+|{<br>&emsp;"structure": {<br>&emsp;&emsp;"root": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;&emsp;"type": "folder",<br>&emsp;&emsp;&emsp;&emsp;"folderId": 7,<br>&emsp;&emsp;&emsp;&emsp;"name": "폴더 이름",<br>&emsp;&emsp;&emsp;&emsp;"children": []<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"recycleBin": []<br>&emsp;}<br>}| |
 
 세부사항
 - `structure`의 경우 _폴더를 삭제한 후의 폴더구조_ 를 json트리 형태로 보내줘야함
@@ -176,7 +176,7 @@
 
 |요청예시|응답예시|
 |-|-|
-|{<br>&emsp;"parentFolderId": `이동하려는픽 id`,<br>&emsp;"structure": {<br>&emsp;&emsp;"root": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;&emsp;"type": "pick",<br>&emsp;&emsp;&emsp;&emsp;"pickId": 7,<br>&emsp;&emsp;&emsp;&emsp;"name": "픽 이름"<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"recycleBin": []<br>&emsp;}<br>}| |
+|{<br>&emsp;"structure": {<br>&emsp;&emsp;"root": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;&emsp;"type": "pick",<br>&emsp;&emsp;&emsp;&emsp;"pickId": 7,<br>&emsp;&emsp;&emsp;&emsp;"name": "픽 이름"<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"recycleBin": []<br>&emsp;}<br>}| |
 
 세부사항
 - `structure`의 경우 _픽을 삭제한 후의 폴더구조_ 를 json트리 형태로 보내줘야함

@@ -1,5 +1,13 @@
 # Folder Api
+
 ## 요약
+| HTTP Method | API Endpoint                 | Description                                                    |
+|-------------|------------------------------|----------------------------------------------------------------|
+|`POST`|`/api/folders/`|폴더 생성|
+|`GET`|`/api/folders/`|기본 폴더 정보 조회|
+|`GET`|`/api/folders/parent/{folderId}`|특정 폴더에 속한 폴더 정보 조회|
+|`PUT`|`/api/folders/{folderId}`|폴더 이름 변경|
+
 ## Api 상세
 | HTTP Method | API Endpoint                 | Description                                                    |
 |-------------|------------------------------|----------------------------------------------------------------|
@@ -55,6 +63,7 @@
 # Pick Api
 ## 요약
 ## Api 상세
+[상원님 작성예정]
 
 # StructureApi
 ## 요약

@@ -90,6 +90,8 @@
 | |{<br>&emsp;"root": [<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"id": "1",<br>&emsp;&emsp;&emsp;"type": "folder"<br>&emsp;&emsp;&emsp;"folderId": 1,<br>&emsp;&emsp;&emsp;"name": "Favorites",<br>&emsp;&emsp;&emsp;"children": []<br>&emsp;&emsp;},<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"id": "2",<br>&emsp;&emsp;&emsp;"type": "folder",<br>&emsp;&emsp;&emsp;"folderId": 5,<br>&emsp;&emsp;&emsp;"name": "Frontend",<br>&emsp;&emsp;&emsp;"children": [<br>&emsp;&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;&emsp;"id": "3",<br>&emsp;&emsp;&emsp;&emsp;&emsp;"type": "pick",<br>&emsp;&emsp;&emsp;&emsp;&emsp;"pickId": 3,<br>&emsp;&emsp;&emsp;&emsp;&emsp;"name": "React Hooks"<br>&emsp;&emsp;&emsp;&emsp;}<br>&emsp;&emsp;&emsp;]<br>&emsp;&emsp;}<br>&emsp;],<br>&emsp;"recycleBin": []<br>}|
 
 ### 세부사항
+- `id`는 클라이언트에서 사용하는 `id`값, 서버에서는 `folderId`, `pickId`만 사용
+- type : folder|pick
 - 사용자의 폴더 구조를 제공
 - 최소 회원가입시 다음과 같은 기본 폴더구조를 반환
 ```
@@ -104,4 +106,13 @@
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
 |`PUT`|`/api/structures/folders/{folderId}`|폴더 이동|
+
+|요청예시|응답예시|
+|-|-|
+|{<br>&emsp;"rootId": `최상위 폴더 id`,<br>&emsp;"recycleBinId": `휴지통 id`,<br>&emsp;"parentFolderId": `이동하려는폴더 id`,<br>&emsp;"structure": {<br>&emsp;&emsp;"root": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;&emsp;"type": "folder",<br>&emsp;&emsp;&emsp;&emsp;"folderId": 7,<br>&emsp;&emsp;&emsp;&emsp;"name": "폴더 이름",<br>&emsp;&emsp;&emsp;&emsp;"children": []<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"recycleBin": []<br>&emsp;}<br>}| |
+
+### 세부사항
+- `structure`의 경우 _폴더를 이동하고 난 후의 폴더구조_ 를 json트리 형태로 보내줘야함
+
+---
 

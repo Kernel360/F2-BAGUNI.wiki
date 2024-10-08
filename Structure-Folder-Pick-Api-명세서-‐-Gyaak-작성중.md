@@ -24,3 +24,16 @@
 세부사항
 - 사용자의 기본 폴더 id를 제공
 - 모든 id는 숫자값임
+
+---
+
+| HTTP Method | API Endpoint                 | Description                                                    |
+|-------------|------------------------------|----------------------------------------------------------------|
+|`GET`|`/api/folders/parent/{folderId}`|특정 폴더에 속한 폴더 정보 조회|
+
+|요청예시|응답예시|
+|-|-|
+|folderId = 3|[<br>&emsp;{<br>&emsp;&emsp;"id" : 2,<br>&emsp;&emsp;"name" : "폴더이름2",<br>&emsp;&emsp;"parentFolderId" : 3,<br>&emsp;&emsp;"userId" : 1<br>&emsp;},<br>&emsp;{<br>&emsp;&emsp;"id" : 5,<br>&emsp;&emsp;"name" : "폴더이름5",<br>&emsp;&emsp;"parentFolderId" : 3,<br>&emsp;&emsp;"userId" : 1<br>&emsp;}<br>]|
+
+---
+

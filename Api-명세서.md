@@ -1,45 +1,45 @@
 # Folder Api
 
 ## 요약
-| HTTP Method | API Endpoint                 | Description                                                    |
-|-------------|------------------------------|----------------------------------------------------------------|
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
 |`POST`|`/api/folders/`|폴더 생성|
 |`GET`|`/api/folders/`|기본 폴더 정보 조회|
 |`GET`|`/api/folders/parent/{folderId}`|특정 폴더에 속한 폴더 정보 조회|
 |`PUT`|`/api/folders/{folderId}`|폴더 이름 변경|
 
 ## Api 상세
-| HTTP Method | API Endpoint                 | Description                                                    |
-|-------------|------------------------------|----------------------------------------------------------------|
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
 |`POST`|`/api/folders/`|폴더 생성|
 
 |요청예시|응답예시|
 |-|-|
 |{<br>&emsp;"name" : "폴더이름"<br>}|{<br>&emsp;"id" : 1,<br>&emsp;"name" : "폴더이름",<br>&emsp;"parentFolderId" : null,<br>&emsp;"userId" : 1<br>}|
 
-세부사항
+### 세부사항
 - 현재 생성된 폴더는 임시폴더이므로 `PUT` `/api/structures/folders`를 호출하여 적절한 폴더 밑으로 이동시킨후 사용 가능
 - 폴더이름이 중복되면 예외발생
   - 중복은 해당 사용자가 등록한 폴더명에서만 체크
 
 ---
 
-| HTTP Method | API Endpoint                 | Description                                                    |
-|-------------|------------------------------|----------------------------------------------------------------|
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
 |`GET`|`/api/folders/`|기본 폴더 정보 조회|
 
 |요청예시|응답예시|
 |-|-|
 | |{<br>&emsp;"userId" : `현재 사용자 id`,<br>&emsp;"RECYCLE_BIN" : `휴지통 폴더 id`,<br>&emsp;"UNCLASSIFIED" : `미분류 폴더 id`,<br>&emsp;"ROOT" : `최상위 폴더 id`<br>}|
 
-세부사항
+### 세부사항
 - 사용자의 기본 폴더 id를 제공
 - 모든 id는 숫자값임
 
 ---
 
-| HTTP Method | API Endpoint                 | Description                                                    |
-|-------------|------------------------------|----------------------------------------------------------------|
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
 |`GET`|`/api/folders/parent/{folderId}`|특정 폴더에 속한 폴더 정보 조회|
 
 |요청예시|응답예시|
@@ -48,24 +48,43 @@
 
 ---
 
-| HTTP Method | API Endpoint                 | Description                                                    |
-|-------------|------------------------------|----------------------------------------------------------------|
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
 |`PUT`|`/api/folders/{folderId}`|폴더 이름 변경|
 
 |요청예시|응답예시|
 |-|-|
 |{<br>&emsp;"name" : "폴더이름"<br>}| |
 
-세부사항
+### 세부사항
 - 중복된 이름으로 변경시 예외 발생
   - 중복은 해당 사용자가 등록한 폴더명에서만 체크
 
 # Pick Api
+
 ## 요약
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+
 ## Api 상세
 [상원님 작성예정]
 
 # StructureApi
+
 ## 요약
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`GET`|`/api/structures/`|사용자 폴더구조 조회|
+|`GET`|`/api/folders/`|기본 폴더 정보 조회|
+|`GET`|`/api/folders/parent/{folderId}`|특정 폴더에 속한 폴더 정보 조회|
+|`PUT`|`/api/folders/{folderId}`|폴더 이름 변경|
+
 ## Api 상세
-갸아앙가악아악
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`GET`|`/api/structures/`|사용자 폴더구조 조회|
+
+|요청예시|응답예시|
+|-|-|
+| |{<br>&emsp;"root": [<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"id": "1",<br>&emsp;&emsp;&emsp;"type": "folder"<br>&emsp;&emsp;&emsp;"folderId": 1,<br>&emsp;&emsp;&emsp;"name": "Favorites",<br>&emsp;&emsp;&emsp;"children": []<br>&emsp;&emsp;},<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"id": "2",<br>&emsp;&emsp;&emsp;"type": "folder",<br>&emsp;&emsp;&emsp;"folderId": 5,<br>&emsp;&emsp;&emsp;"name": "Frontend",<br>&emsp;&emsp;&emsp;"children": [<br>&emsp;&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;&emsp;"id": "3",<br>&emsp;&emsp;&emsp;&emsp;&emsp;"type": "pick",<br>&emsp;&emsp;&emsp;&emsp;&emsp;"pickId": 3,<br>&emsp;&emsp;&emsp;&emsp;&emsp;"name": "React Hooks"<br>&emsp;&emsp;&emsp;&emsp;}<br>&emsp;&emsp;&emsp;]<br>&emsp;&emsp;}<br>&emsp;],<br>&emsp;"recycleBin": []<br>}|
+

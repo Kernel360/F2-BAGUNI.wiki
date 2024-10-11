@@ -12,7 +12,7 @@
 ## 요약
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`GET`|`/api/v2/tags|태그 목록 조회|
+|`GET`|`/api/v2/tags`|태그 목록 조회|
 |`POST`|`/api/v2/tags`|태그 생성|
 |`PUT`|`/api/v2/tags`|태그 수정|
 |`DELETE`|`/api/v2/tags`|태그 삭제|
@@ -23,7 +23,7 @@
 
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`GET`|`/api/v2/tags|사용자가 등록한 전체 태그 목록을 조회합니다.|
+|`GET`|`/api/v2/tags`|사용자가 등록한 전체 태그 목록을 조회합니다.|
 
 |요청예시|응답예시|
 |-|-|
@@ -59,7 +59,7 @@
 
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`PUT`|`/api/v2/tags/move/`|태그 순서를 변경합니다. 변경된 순서로 태그id 배열을 입력받습니다.|
+|`PUT`|`/api/v2/tags/move`|태그 순서를 변경합니다. 변경된 순서로 태그id 배열을 입력받습니다.|
 
 |요청예시|응답예시|
 |-|-|

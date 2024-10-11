@@ -59,11 +59,11 @@
 
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`PUT`|`/api/v2/tags/move`|태그 순서를 변경합니다. 변경된 순서로 태그id 배열을 입력받습니다.|
+|`PUT`|`/api/v2/tags/move`|태그 순서를 변경합니다.<br>변경된 순서로 태그id 배열을 입력받습니다.<br>변경하려는 순서는 0부터 시작|
 
 |요청예시|응답예시|
 |-|-|
-|{<br>&emsp;"tagId" : 2,<br>&emsp;"tagOrder" : 3 // 변경하려는 순서를 입력(0부터 시작)<br>}|{<br>&emsp;"tagIdList" : [5, 7, 1, 2, 9, 3]<br>}|
+|{<br>&emsp;"tagId" : 2,<br>&emsp;"tagOrder" : 3<br>}|{<br>&emsp;"tagIdList" : [5, 7, 1, 2, 9, 3]<br>}|
 
 ---
 

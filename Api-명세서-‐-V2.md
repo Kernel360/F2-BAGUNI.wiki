@@ -6,9 +6,11 @@
 ## Api 상세
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`GET`|`/api/auth/login/kakao`|카카오 로그인|
-|`GET`|`/api/auth/login/naver`|네이버 로그인|
-|`GET`|`/api/auth/login/google`|구글 로그인|
+|`GET`|`/api/v2/auth/login/kakao`|카카오 로그인|
+|`GET`|`/api/v2/auth/login/naver`|네이버 로그인|
+|`GET`|`/api/v2/auth/login/google`|구글 로그인|
+
+---
 
 # Tag Api
 
@@ -79,6 +81,24 @@
 |요청예시|응답예시|
 |-|-|
 
+---
+
+# Pick Api
+
+## 요약
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`GET`|/api/v2/picks/{pickId}|픽 상세 정보 조회|
+|`GET`|/api/v2/picks?parentId={parentFolderId}|부모 폴더 픽 리스트 조회|
+|`GET`|/api/v2/picks/unclassified|미분류 폴더 픽 리스트 조회|
+|`POST`|/api/v2/picks|픽 생성|
+|`PUT`|/api/v2/picks|픽 수정|
+|`DELETE`|/api/v2/picks|픽 삭제|
+
+## Api 상세
+
+### 태그 목록 조회
+
 # Folder Api
 
 ## 요약
@@ -86,6 +106,7 @@
 |-|-|-|
 
 ## Api 상세
+dol;asdklrj;nnaklsdrklsdr 귀찮아ㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏ
 
 # Pick Api
 

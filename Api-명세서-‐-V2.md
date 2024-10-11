@@ -6,6 +6,9 @@
 ## Api 상세
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
+|`GET`|`/api/auth/login/kakao`|카카오 로그인|
+|`GET`|`/api/auth/login/naver`|네이버 로그인|
+|`GET`|`/api/auth/login/google`|구글 로그인|
 
 # Tag Api
 

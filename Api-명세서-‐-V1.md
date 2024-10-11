@@ -12,7 +12,8 @@
 ## 요약
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|
+
+[v2로 이관]
 
 
 

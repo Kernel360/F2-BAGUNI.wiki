@@ -87,9 +87,87 @@
 ## 요약
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
+|`GET`|/api/picks/{pickId}|픽 상세 정보 조회|
+|`GET`|/api/picks|본인 폴더 픽 리스트 조회|
+|`GET`|/api/picks?parentId=1|부모 폴더 픽 리스트 조회|
+|`GET`|/api/picks?folderType=UNCLASSIFIED|미분류 폴더 픽 리스트 조회|
+|`POST`|/api/picks|픽 생성(미분류 폴더로 생성), 이동하고 싶으면 이동 요청하기|
+|`PUT`|/api/picks|픽(제목, 메모, 태그) 수정|
+|`DELETE`|/api/picks|픽 삭제|
 
 ## Api 상세
-[상원님 작성예정]
+
+### 픽 상세 정보 조회
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`GET`|/api/picks/{pickId}|픽 상세 정보 조회|
+
+|요청예시|응답예시|
+|-|-|
+| |{<br>&emsp;"id": 2,<br>&emsp;"title": "제목",<br>&emsp;"memo": "메모",<br>&emsp;"folderId": 1,<br>&emsp;"userId": 1,<br>&emsp;"tagList": [<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"tagId": 1,<br>&emsp;&emsp;&emsp;"tagName": "tag1",<br>&emsp;&emsp;&emsp;"tagOrder": 0,<br>&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;},<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"tagId": 2,<br>&emsp;&emsp;&emsp;"tagName": "tag2",<br>&emsp;&emsp;&emsp;"tagOrder": 1,<br>&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;},<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"tagId": 3,<br>&emsp;&emsp;&emsp;"tagName": "tag3",<br>&emsp;&emsp;&emsp;"tagOrder": 2,<br>&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;},<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"tagId": 4,<br>&emsp;&emsp;&emsp;"tagName": "tag4",<br>&emsp;&emsp;&emsp;"tagOrder": 3,<br>&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;},<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"tagId": 5,<br>&emsp;&emsp;&emsp;"tagName": "tag5",<br>&emsp;&emsp;&emsp;"tagOrder": 4,<br>&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;}<br>&emsp;],<br>&emsp;"linkUrlResponse": {<br>&emsp;&emsp;"id": 2,<br>&emsp;&emsp;"url": "title",<br>&emsp;&emsp;"imageUrl": null<br>&emsp;}<br>}|
+- - -
+### 본인 폴더 픽 리스트 조회
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`GET`|/api/picks|본인 폴더 픽 리스트 조회|
+
+|요청예시|응답예시|
+|-|-|
+| |[<br>&emsp;{<br>&emsp;&emsp;"id": 2,<br>&emsp;&emsp;"title": "제목",<br>&emsp;&emsp;"memo": "메모",<br>&emsp;&emsp;"folderId": 1,<br>&emsp;&emsp;"userId": 1,<br>&emsp;&emsp;"tagList": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 1,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag1",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 0,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 2,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag2",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 1,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 3,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag3",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 2,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 4,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag4",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 3,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 5,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag5",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 4,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"linkUrlResponse": {<br>&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;"url": "title",<br>&emsp;&emsp;&emsp;"imageUrl": null<br>&emsp;&emsp;}<br>&emsp;},<br>&emsp;{<br>&emsp;&emsp;"id": 3,<br>&emsp;&emsp;"title": "string",<br>&emsp;&emsp;"memo": "string",<br>&emsp;&emsp;"folderId": 1,<br>&emsp;&emsp;"userId": 1,<br>&emsp;&emsp;"tagList": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 3,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag3",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 2,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 4,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag4",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 3,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 1,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag1",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 0,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"linkUrlResponse": {<br>&emsp;&emsp;&emsp;"id": 1,<br>&emsp;&emsp;&emsp;"url": "string",<br>&emsp;&emsp;&emsp;"imageUrl": "string"<br>&emsp;&emsp;}<br>&emsp;}<br>]
+|
+- - -
+### 부모 폴더 픽 리스트 조회
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`GET`|/api/picks?parentId=1|부모 폴더 픽 리스트 조회|
+
+|요청예시|응답예시|
+|-|-|
+| |[<br>&emsp;{<br>&emsp;&emsp;"id": 2,<br>&emsp;&emsp;"title": "제목",<br>&emsp;&emsp;"memo": "메모",<br>&emsp;&emsp;"folderId": 1,<br>&emsp;&emsp;"userId": 1,<br>&emsp;&emsp;"tagList": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 1,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag1",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 0,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 2,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag2",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 1,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 3,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag3",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 2,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 4,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag4",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 3,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 5,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag5",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 4,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"linkUrlResponse": {<br>&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;"url": "title",<br>&emsp;&emsp;&emsp;"imageUrl": null<br>&emsp;&emsp;}<br>&emsp;},<br>&emsp;{<br>&emsp;&emsp;"id": 3,<br>&emsp;&emsp;"title": "string",<br>&emsp;&emsp;"memo": "string",<br>&emsp;&emsp;"folderId": 1,<br>&emsp;&emsp;"userId": 1,<br>&emsp;&emsp;"tagList": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 3,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag3",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 2,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 4,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag4",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 3,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 1,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag1",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 0,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"linkUrlResponse": {<br>&emsp;&emsp;&emsp;"id": 1,<br>&emsp;&emsp;&emsp;"url": "string",<br>&emsp;&emsp;&emsp;"imageUrl": "string"<br>&emsp;&emsp;}<br>&emsp;}<br>]|
+- - -
+### 미분류 폴더 픽 리스트 조회
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`GET`|/api/picks?folderType=UNCLASSIFIED|미분류 폴더 픽 리스트 조회|
+
+|요청예시|응답예시|
+|-|-|
+| |[<br>&emsp;{<br>&emsp;&emsp;"id": 2,<br>&emsp;&emsp;"title": "제목",<br>&emsp;&emsp;"memo": "메모",<br>&emsp;&emsp;"folderId": 1,<br>&emsp;&emsp;"userId": 1,<br>&emsp;&emsp;"tagList": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 1,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag1",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 0,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 2,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag2",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 1,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 3,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag3",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 2,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 4,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag4",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 3,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 5,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag5",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 4,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"linkUrlResponse": {<br>&emsp;&emsp;&emsp;"id": 2,<br>&emsp;&emsp;&emsp;"url": "title",<br>&emsp;&emsp;&emsp;"imageUrl": null<br>&emsp;&emsp;}<br>&emsp;},<br>&emsp;{<br>&emsp;&emsp;"id": 3,<br>&emsp;&emsp;"title": "string",<br>&emsp;&emsp;"memo": "string",<br>&emsp;&emsp;"folderId": 1,<br>&emsp;&emsp;"userId": 1,<br>&emsp;&emsp;"tagList": [<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 3,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag3",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 2,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 4,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag4",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 3,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;},<br>&emsp;&emsp;&emsp;{<br>&emsp;&emsp;&emsp;&emsp;"tagId": 1,<br>&emsp;&emsp;&emsp;&emsp;"tagName": "tag1",<br>&emsp;&emsp;&emsp;&emsp;"tagOrder": 0,<br>&emsp;&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;&emsp;}<br>&emsp;&emsp;],<br>&emsp;&emsp;"linkUrlResponse": {<br>&emsp;&emsp;&emsp;"id": 1,<br>&emsp;&emsp;&emsp;"url": "string",<br>&emsp;&emsp;&emsp;"imageUrl": "string"<br>&emsp;&emsp;}<br>&emsp;}<br>]|
+- - -
+### 픽 생성
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`POST`|/api/picks|픽 생성(미분류 폴더로 생성), 이동하고 싶으면 이동 요청하기|
+
+|요청예시|응답예시|
+|-|-|
+|{<br>&emsp;"memo": "메모",<br>&emsp;"title": "제목",<br>&emsp;"tagIdList": [<br>&emsp;&emsp;3, 1, 2<br>&emsp;],<br>&emsp;"linkRequest": {<br>&emsp;&emsp;"url": "/url",<br>&emsp;&emsp;"title": "링크 제목",<br>&emsp;&emsp;"description": "링크 설명",<br>&emsp;&emsp;"imageUrl": "/imageUrl"<br>&emsp;}<br>}|{<br>&emsp;"id": 4,<br>&emsp;"title": "제목",<br>&emsp;"memo": "메모",<br>&emsp;"folderId": 1,<br>&emsp;"userId": 1,<br>&emsp;"tagList": [<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"tagId": 3,<br>&emsp;&emsp;&emsp;"tagName": "tag3",<br>&emsp;&emsp;&emsp;"tagOrder": 2,<br>&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;},<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"tagId": 1,<br>&emsp;&emsp;&emsp;"tagName": "tag1",<br>&emsp;&emsp;&emsp;"tagOrder": 0,<br>&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;},<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"tagId": 2,<br>&emsp;&emsp;&emsp;"tagName": "tag2",<br>&emsp;&emsp;&emsp;"tagOrder": 1,<br>&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;}<br>&emsp;],<br>&emsp;"linkUrlResponse": {<br>&emsp;&emsp;"id": 3,<br>&emsp;&emsp;"url": "링크 제목",<br>&emsp;&emsp;"imageUrl": null<br>&emsp;}<br>}|
+
+세부 사항
+- 응답은 우선 모든 정보를 담아두었음.
+- 클라이언트 측에서 생성되었을 때 데이터가 필요없다고 판단되는 경우 응답은 제거할 수 있음. 
+- - -
+### 픽 수정
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`PUT`|/api/picks|픽(제목, 메모, 태그) 수정|
+
+|요청예시|응답예시|
+|-|-|
+|{<br>&emsp;"id": 2,<br>&emsp;"title": "제목제목",<br>&emsp;"memo": "메모메모",<br>&emsp;"tagIdList": [<br>&emsp;&emsp;1, 3, 4<br>&emsp;]<br>}|{<br>&emsp;"id": 2,<br>&emsp;"title": "제목제목",<br>&emsp;"memo": "메모메모",<br>&emsp;"folderId": 1,<br>&emsp;"userId": 1,<br>&emsp;"tagList": [<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"tagId": 1,<br>&emsp;&emsp;&emsp;"tagName": "tag1",<br>&emsp;&emsp;&emsp;"tagOrder": 0,<br>&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;},<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"tagId": 3,<br>&emsp;&emsp;&emsp;"tagName": "tag3",<br>&emsp;&emsp;&emsp;"tagOrder": 2,<br>&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;},<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"tagId": 4,<br>&emsp;&emsp;&emsp;"tagName": "tag4",<br>&emsp;&emsp;&emsp;"tagOrder": 3,<br>&emsp;&emsp;&emsp;"colorNumber": 0,<br>&emsp;&emsp;&emsp;"userId": 1<br>&emsp;&emsp;}<br>&emsp;],<br>&emsp;"linkUrlResponse": {<br>&emsp;&emsp;"id": 2,<br>&emsp;&emsp;"url": "title",<br>&emsp;&emsp;"imageUrl": null<br>&emsp;}<br>}|
+
+세부 사항
+- 응답은 우선 모든 정보를 담아두었음.
+- 클라이언트 측에서 생성되었을 때 데이터가 필요없다고 판단되는 경우 응답은 제거할 수 있음. 
+- - -
+### 픽 삭제
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`DELETE`|/api/picks|픽 삭제|
+
+|요청예시|응답예시|
+|-|-|
+|{<br>&emsp;"id": 2<br>}||
 
 # StructureApi
 

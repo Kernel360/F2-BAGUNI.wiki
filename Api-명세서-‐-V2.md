@@ -39,7 +39,7 @@
 
 |요청예시|응답예시|
 |-|-|
-|{<br>&emsp;"tagName" : "태그이름1",<br>&emsp;"colorNumber" : 9<br>}| |
+|{<br>&emsp;"tagName" : "태그이름1",<br>&emsp;"colorNumber" : 9<br>}|{<br>&emsp;"tagId" : 7,<br>&emsp;"tagName" : "태그이름1",<br>&emsp;"colorNumber" : 9<br>}|
 
 ---
 

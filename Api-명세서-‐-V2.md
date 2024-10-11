@@ -1,3 +1,6 @@
+확인 필요한 부분
+- 태그 이동
+
 # Login Api
 
 ## Api 상세
@@ -44,14 +47,34 @@
 
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`PUT`|`/api/v2/tags`|태그 수정|
+|`PUT`|`/api/v2/tags`|태그 이름과 색상을 수정합니다.|
 
 |요청예시|응답예시|
 |-|-|
 |{<br>&emsp;"tagId": 2,<br>&emsp;"tagName" : "수정된태그이름222",<br>&emsp;"colorNumber" : 9<br>}| |
 
+---
 
+### 태그 이동
 
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`PUT`|`/api/v2/tags/move/`|태그 순서를 변경합니다. 변경된 순서로 태그id 배열을 입력받습니다.|
+
+|요청예시|응답예시|
+|-|-|
+|{<br>&emsp;"tagId" : 2,<br>&emsp;"tagOrder" : 3 // 변경하려는 순서를 입력(0부터 시작)<br>}|{<br>&emsp;"tagIdList" : [5, 7, 1, 2, 9, 3]<br>}|
+
+---
+
+### 태그 삭제
+
+|HTTP Method|API Endpoint|Description|
+|-|-|-|
+|`DELETE`|`/api/v2/tags/{tagId}`|태그를 삭제합니다.|
+
+|요청예시|응답예시|
+|-|-|
 
 # Folder Api
 

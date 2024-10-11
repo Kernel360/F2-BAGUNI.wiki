@@ -9,7 +9,8 @@
 ## 요약
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-
+|`GET`|`/api/v2/tags?parent={parentId}`|
+|`POST`|`/api/v2/tags`|태그 생성|
 
 
 # Folder Api

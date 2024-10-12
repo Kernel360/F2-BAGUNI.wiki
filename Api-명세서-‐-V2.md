@@ -8,9 +8,9 @@
 ## Api 상세
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`GET`|`/api/v2/auth/login/kakao`|카카오 로그인|
-|`GET`|`/api/v2/auth/login/naver`|네이버 로그인|
-|`GET`|`/api/v2/auth/login/google`|구글 로그인|
+|`GET`|`/api/auth/login/kakao`|카카오 로그인|
+|`GET`|`/api/auth/login/naver`|네이버 로그인|
+|`GET`|`/api/auth/login/google`|구글 로그인|
 
 ---
 
@@ -19,10 +19,10 @@
 ## 요약
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`GET`|`/api/v2/tags`|태그 목록 조회|
-|`POST`|`/api/v2/tags`|태그 생성|
-|`PUT`|`/api/v2/tags`|태그 수정|
-|`DELETE`|`/api/v2/tags`|태그 삭제|
+|`GET`|`/api/tags`|태그 목록 조회|
+|`POST`|`/api/tags`|태그 생성|
+|`PUT`|`/api/tags`|태그 수정|
+|`DELETE`|`/api/tags`|태그 삭제|
 
 ## Api 상세
 
@@ -30,7 +30,7 @@
 
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`GET`|`/api/v2/tags`|사용자가 등록한 전체 태그 목록을 조회합니다.|
+|`GET`|`/api/tags`|사용자가 등록한 전체 태그 목록을 조회합니다.|
 
 |요청예시|응답예시|
 |-|-|
@@ -42,7 +42,7 @@
 
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`POST`|`/api/v2/tags`|태그이름과 색을 받아 태그를 생성합니다.|
+|`POST`|`/api/tags`|태그이름과 색을 받아 태그를 생성합니다.|
 
 |요청예시|응답예시|
 |-|-|
@@ -54,7 +54,7 @@
 
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`PUT`|`/api/v2/tags`|태그 이름과 색상을 수정합니다.|
+|`PUT`|`/api/tags`|태그 이름과 색상을 수정합니다.|
 
 |요청예시|응답예시|
 |-|-|
@@ -66,7 +66,7 @@
 
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`PUT`|`/api/v2/tags/move`|태그 순서를 변경합니다.<br>변경된 순서로 태그id 배열을 입력받습니다.<br>변경하려는 순서는 0부터 시작|
+|`PUT`|`/api/tags/move`|태그 순서를 변경합니다.<br>변경된 순서로 태그id 배열을 입력받습니다.<br>변경하려는 순서는 0부터 시작|
 
 |요청예시|응답예시|
 |-|-|
@@ -78,7 +78,7 @@
 
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`DELETE`|`/api/v2/tags/{tagId}`|태그를 삭제합니다.|
+|`DELETE`|`/api/tags/{tagId}`|태그를 삭제합니다.|
 
 |요청예시|응답예시|
 |-|-|
@@ -90,12 +90,12 @@
 ## 요약
 |HTTP Method|API Endpoint|Description|
 |-|-|-|
-|`GET`|/api/v2/picks/{pickId}|픽 상세 정보 조회|
-|`GET`|/api/v2/picks?parentId={parentFolderId}|부모 폴더 픽 리스트 조회|
-|`GET`|/api/v2/picks/unclassified|미분류 폴더 픽 리스트 조회|
-|`POST`|/api/v2/picks|픽 생성|
-|`PUT`|/api/v2/picks|픽 수정|
-|`DELETE`|/api/v2/picks|픽 삭제|
+|`GET`|/api/picks/{pickId}|픽 상세 정보 조회|
+|`GET`|/api/picks?parentId={parentFolderId}|부모 폴더 픽 리스트 조회|
+|`GET`|/api/picks/unclassified|미분류 폴더 픽 리스트 조회|
+|`POST`|/api/picks|픽 생성|
+|`PUT`|/api/picks|픽 수정|
+|`DELETE`|/api/picks|픽 삭제|
 
 ## Api 상세
 
@@ -108,7 +108,7 @@
 |-|-|-|
 
 ## Api 상세
-dol;asdklrj;nnaklsdrklsdr 귀찮아ㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏ
+
 
 # Pick Api
 

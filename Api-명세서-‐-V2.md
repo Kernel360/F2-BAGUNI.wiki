@@ -3,6 +3,9 @@
 - url로 픽 조회(혹은 등록됬는지 여부 boolean으로 반환..?
 - 최근 등록한 픽 목록 조회
 
+# 접속 도메인
+| https://v2.minlife.me
+
 # Login Api
 
 ## Api 상세

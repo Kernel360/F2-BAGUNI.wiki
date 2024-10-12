@@ -4,7 +4,7 @@
 - 최근 등록한 픽 목록 조회
 
 # 접속 도메인
-| https://v2.minlife.me
+### https://v2.minlife.me
 
 # Login Api
 

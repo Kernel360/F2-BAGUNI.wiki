@@ -29,6 +29,7 @@
     | PK-002 | 잘못된 Pick 접근, 다른 사용자의 Pick에 접근 | `Warning` |
     | PK-003 | 잘못된 Pick 접근, 폴더가 아닌 Root에 접근 | `Warning` |
     | PK-004 | 휴지통이 아닌 폴더에서 픽 삭제는 허용되지 않음 | `Warning` |
+    | PK-005 | 픽 제목이 허용된 최대 길이를 초과했습니다 | `Warning` |
 - **Folder**
     
     

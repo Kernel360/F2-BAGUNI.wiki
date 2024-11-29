@@ -29,7 +29,6 @@
     | PK-002 | 잘못된 Pick 접근, 다른 사용자의 Pick에 접근 | `Warning` |
     | PK-003 | 잘못된 Pick 접근, 폴더가 아닌 Root에 접근 | `Warning` |
     | PK-004 | 휴지통이 아닌 폴더에서 픽 삭제는 허용되지 않음 | `Warning` |
-    | PK-005 | 픽 제목이 허용된 최대 길이를 초과했습니다 | `Normal` |
 - **Folder**
     
     
@@ -44,7 +43,15 @@
     | FO-006 | 기본 폴더는 1개만 존재할 수 있음 | `Fatal` |
     | FO-007 | 이동하려는 폴더들의 범위가 올바르지 않음 | `Warning` |
     | FO-008 | 부모 폴더가 올바르지 않음 | `Warning` |
-    | FO-009 | 루트 폴더에 대한 검색은 허용되지 않음 | `Warning` |
+- **Share Folder**
+    
+    
+    | 코드 | 설명 | 수준 |
+    | --- | --- | --- |
+    | SF-000 | 존재하지 않는 SharedFolder | `Normal` |
+    | SF-001 | 잘못된 SharedFolder 접근, 다른 사용자의 SharedFolder에 접근 | `Warning` |
+    | SF-002 | 해당 폴더는 공유될 수 없는 폴더입니다! | `Fatal` |
+    | SF-003 | 이미 공유된 폴더는 다시 공유 상태가 될 수 없습니다. | `Warning` |
 - **Tag**
     
     

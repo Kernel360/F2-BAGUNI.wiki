@@ -1,3 +1,7 @@
+- **에러 코드 백엔드 코드**
+    - `ErrorLevel` : https://github.com/Kernel360/F2-BAGUNI/blob/main/backend/baguni-common/src/main/java/baguni/common/exception/level/ErrorLevel.java
+    - `ErrorCode`  : https://github.com/Kernel360/F2-BAGUNI/blob/main/backend/baguni-domain/src/main/java/baguni/domain/exception/folder/ApiFolderErrorCode.java
+
 - **에러 코드 수준**
     
     `Normal`  

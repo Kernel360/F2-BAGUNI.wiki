@@ -1,5 +1,8 @@
 ## 목차
 
+#### 서비스 구성도
+![image](https://github.com/user-attachments/assets/cf2f8fc9-a5be-48a2-9854-cff1e2f57427)
+
 #### :star: 공통 명세
 - [협업 규칙](https://github.com/Kernel360/F2-TECHPICK/wiki/%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D-%EC%A0%95%EC%9D%98)
 - [Api 명세서 ‐ 서비스 에러 코드](https://github.com/Kernel360/F2-TECHPICK/wiki/Api-%EB%AA%85%EC%84%B8%EC%84%9C-%E2%80%90-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%97%90%EB%9F%AC-%EC%BD%94%EB%93%9C)

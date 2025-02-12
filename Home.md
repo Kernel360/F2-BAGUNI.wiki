@@ -1,6 +1,6 @@
 ## 목차
 
-#### 서비스 구성도
+#### :classical_building: 서비스 구성도
 ![image](https://github.com/user-attachments/assets/cf2f8fc9-a5be-48a2-9854-cff1e2f57427)
 
 #### :star: 공통 명세

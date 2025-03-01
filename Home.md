@@ -1,7 +1,7 @@
 ## 목차
 
 #### :classical_building: 서비스 구성도
-![image](https://github.com/user-attachments/assets/cf2f8fc9-a5be-48a2-9854-cff1e2f57427)
+![image](https://github.com/user-attachments/assets/c41d2d9c-891d-4f4c-9a80-59f6fc7ffd66)
 
 #### :star: 공통 명세
 - [협업 규칙](https://github.com/Kernel360/F2-TECHPICK/wiki/%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D-%EC%A0%95%EC%9D%98)
